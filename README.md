@@ -84,6 +84,14 @@ back, `v1 -> v2` promoted. v2 routes like v1, so it was promoted for **tying** o
 rule, not for routing better; what changed is that production now knows the new kind
 of prompt.
 
+## What it looks like
+
+Grafana's router dashboard with live traffic, the MLflow registry with each router
+version and its aliases, the Prometheus alert rules, and an Evidently drift report.
+Recorded on 7 Dec 2026 from the system running locally with `stack up --ui` ([uv-ai-stack](https://github.com/Utsav0706/uv-ai-stack)).
+
+![Pitwall: Grafana, MLflow registry, Prometheus alerts and a drift report](docs/images/pitwall_tour.gif)
+
 ## How it works
 
 ```mermaid
